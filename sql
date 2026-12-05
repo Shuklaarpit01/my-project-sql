@@ -1,6 +1,9 @@
 
 
--- Create Database
+Priya', 19, 'Vadodara', 95),
+(4, 'Neha', 20, 'Rajkot', 88);
+
+-- Display A-- Create Database
 CREATE DATABASE School;
 
 -- Use Database
@@ -19,10 +22,7 @@ CREATE TABLE Students (
 INSERT INTO Students VALUES
 (1, 'Rahul', 20, 'Ahmedabad', 85),
 (2, 'Amit', 21, 'Surat', 90),
-(3, 'Priya', 19, 'Vadodara', 95),
-(4, 'Neha', 20, 'Rajkot', 88);
-
--- Display All Students
+(3, 'll Students
 SELECT * FROM Students;
 
 -- Find Students with Marks Above 85
